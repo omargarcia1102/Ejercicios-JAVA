@@ -3,10 +3,6 @@ package Principal;
 import java.util.Scanner;
 import java.util.Random;
 
-/**
- *
- * @author Equipo
- */
 public class Ejercicios {
 
     public static void main(String[] args) {
